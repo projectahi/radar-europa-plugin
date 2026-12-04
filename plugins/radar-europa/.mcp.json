@@ -2,7 +2,7 @@
   "mcpServers": {
     "radar-europa": {
       "type": "http",
-      "url": "https://connect.ahiapp.ai/radar-plugin/mcp"
+      "url": "https://radareuropa.com/mcp"
     }
   }
 }

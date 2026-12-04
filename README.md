@@ -21,7 +21,7 @@ claude --plugin-dir ./plugins/radar-europa
 
 ## MCP server
 
-`https://connect.ahiapp.ai/radar-plugin/mcp` (streamable HTTP). The server needs no sign-in today.
+`https://radareuropa.com/mcp` (streamable HTTP). The server needs no sign-in today.
 
 ## Skills
 
