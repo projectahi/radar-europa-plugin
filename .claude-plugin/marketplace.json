@@ -1,0 +1,16 @@
+{
+  "name": "radar-europa",
+  "owner": {
+    "name": "AHI"
+  },
+  "metadata": {
+    "description": "Radar Europa: EU and Portuguese public procurement data and workflow skills."
+  },
+  "plugins": [
+    {
+      "name": "radar-europa",
+      "source": "./plugins/radar-europa",
+      "description": "EU and Portuguese public procurement data plus seven workflow skills for finding, assessing and bidding on opportunities."
+    }
+  ]
+}
