@@ -8,7 +8,7 @@ description: >-
   Past records are history: do not use this skill to find open grants or tenders.
 ---
 
-Read `../_reference/contract.md` first.
+Read `contract.md` in this skill's folder first.
 
 Your job is a brief the user can trust: every figure with its entity, source and period, and nothing the record does not support.
 

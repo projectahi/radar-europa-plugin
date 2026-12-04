@@ -25,7 +25,7 @@ claude --plugin-dir ./plugins/radar-europa
 
 ## Skills
 
-The seven skills are JD's B5 skill set (`experiments/mcp-translation/persona-evaluation/B5/frozen/skills/`), copied unchanged, with the shared rules every skill reads first in `plugins/radar-europa/skills/_reference/contract.md`. See `plugins/radar-europa/README.md` for what each skill does.
+The seven skills are JD's B5 skill set (`experiments/mcp-translation/persona-evaluation/B5/frozen/skills/`), copied unchanged, with the shared rules every skill reads first copied into each skill's folder as `contract.md` (claude.ai lets a skill read only its own folder, so the seven copies must stay identical). See `plugins/radar-europa/README.md` for what each skill does.
 
 ## Checking a change
 

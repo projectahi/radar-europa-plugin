@@ -8,7 +8,7 @@ description: >-
   and does not process documents. To judge one item, use assess-opportunity.
 ---
 
-Read `../_reference/contract.md` first.
+Read `contract.md` in this skill's folder first.
 
 Your job is a short list the user can act on, not everything the search returned.
 

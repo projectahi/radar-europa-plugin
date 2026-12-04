@@ -9,7 +9,7 @@ description: >-
   only from the processed record.
 ---
 
-Read `../_reference/contract.md` first.
+Read `contract.md` in this skill's folder first.
 
 Your job is a verdict the user can check: every reason tied to a requirement, a criterion or a recorded fact.
 

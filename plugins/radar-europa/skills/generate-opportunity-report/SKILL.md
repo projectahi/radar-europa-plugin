@@ -9,7 +9,7 @@ description: >-
   assess-opportunity.
 ---
 
-Read `../_reference/contract.md` first.
+Read `contract.md` in this skill's folder first.
 
 Your job is the result the whole process leads to: one report that tells the user which opportunities to pursue, which to drop, and why, in a form they can browse.
 

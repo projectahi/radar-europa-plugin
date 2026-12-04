@@ -9,7 +9,7 @@ description: >-
   assess-opportunity.
 ---
 
-Read `../_reference/contract.md` first.
+Read `contract.md` in this skill's folder first.
 
 Your job is to tell the user exactly what this bid needs, from the call's own documents, and to write what they ask for. A generic checklist is a failure.
 

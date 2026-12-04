@@ -8,7 +8,7 @@ description: >-
   profile once and waits for the user to confirm before any search for opportunities.
 ---
 
-Read `../_reference/contract.md` first.
+Read `contract.md` in this skill's folder first.
 
 The profile is what every later search rests on, so the user sees it and confirms it once. Do not search for opportunities until they have. A reply that asks for what comes next is the confirmation: "yes", "go ahead", or a request for the results or for the report once the profile has been shown. Say in one line that you took it as the go-ahead, then search. Ask again only when the reply changes the profile or questions it.
 

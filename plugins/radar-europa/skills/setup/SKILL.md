@@ -8,7 +8,7 @@ description: >-
   direct request for research, an assessment or a draft goes straight to that skill.
 ---
 
-Read `../_reference/contract.md` first.
+Read `contract.md` in this skill's folder first.
 
 Your job is to get from the user's first message to a clear search intent with as few questions as possible, then hand over.
 
