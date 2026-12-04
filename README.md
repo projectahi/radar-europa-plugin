@@ -4,11 +4,35 @@ A Claude Code plugin for EU and Portuguese public procurement: an MCP server of 
 
 ## Install
 
-1. Add this repository as a marketplace (the `radar-europa` marketplace).
-2. Install the `radar-europa` plugin from it.
+This repository is a plugin marketplace named `radar-europa`, holding one plugin, also named `radar-europa`. In Claude Code:
+
+```
+/plugin marketplace add <this repository: its GitHub owner/name, or a local path to it>
+/plugin install radar-europa@radar-europa
+```
+
+## Try it without installing
+
+From the repository root, start Claude Code with the plugin loaded for that session only:
+
+```
+claude --plugin-dir ./plugins/radar-europa
+```
 
 ## MCP server
 
 `https://connect.ahiapp.ai/radar-plugin/mcp` (streamable HTTP). The server needs no sign-in today.
 
-See `plugins/radar-europa/README.md` for the skills.
+## Skills
+
+The seven skills are JD's B5 skill set (`experiments/mcp-translation/persona-evaluation/B5/frozen/skills/`), copied unchanged, with the shared rules every skill reads first in `plugins/radar-europa/skills/_reference/contract.md`. See `plugins/radar-europa/README.md` for what each skill does.
+
+## Checking a change
+
+```
+claude plugin validate --strict .
+claude plugin validate --strict ./plugins/radar-europa
+claude --plugin-dir ./plugins/radar-europa plugin details radar-europa
+```
+
+The first two check the marketplace and the plugin manifests. The third lists the skills and the MCP server the plugin loads, with their token cost.
