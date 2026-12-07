@@ -21,7 +21,7 @@ claude --plugin-dir ./plugins/radar-europa
 
 ## MCP server
 
-`https://radareuropa.com/mcp` (streamable HTTP). The server needs no sign-in today.
+`https://connect.radareuropa.com/plugin/mcp` (streamable HTTP). The server needs no sign-in today.
 
 ## Skills
 

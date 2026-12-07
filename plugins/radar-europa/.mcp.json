@@ -2,7 +2,7 @@
   "mcpServers": {
     "radar-europa": {
       "type": "http",
-      "url": "https://radareuropa.com/mcp"
+      "url": "https://connect.radareuropa.com/plugin/mcp"
     }
   }
 }

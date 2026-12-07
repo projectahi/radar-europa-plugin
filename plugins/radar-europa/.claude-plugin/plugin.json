@@ -1,6 +1,6 @@
 {
   "name": "radar-europa",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "EU and Portuguese public procurement data (MCP server) plus seven workflow skills for finding, assessing and bidding on opportunities.",
   "author": {
     "name": "AHI"
