@@ -14,4 +14,4 @@ EU and Portuguese public procurement data (an MCP server) plus seven workflow sk
 
 ## MCP server
 
-`https://connect.radareuropa.com/plugin/mcp` (streamable HTTP, no sign-in today).
+`https://connect.radareuropa.com/plugin/mcp` (streamable HTTP). Needs a sign-in (Claude opens the Radar Europa sign-in page the first time); tool calls are charged to the signed-in account's credits.

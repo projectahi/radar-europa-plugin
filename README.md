@@ -21,7 +21,7 @@ claude --plugin-dir ./plugins/radar-europa
 
 ## MCP server
 
-`https://connect.radareuropa.com/plugin/mcp` (streamable HTTP). The server needs no sign-in today.
+`https://connect.radareuropa.com/plugin/mcp` (streamable HTTP). Every call needs a sign-in: the first time the plugin's tools are used, Claude opens the Radar Europa sign-in page. Tool calls are charged to the signed-in account's credits.
 
 ## Skills
 
